@@ -112,3 +112,9 @@
 2026-12-26 06:42:20,775 | INFO | Registro guardado en data/weather_history.csv.
 2026-12-26 06:42:20,776 | WARNING | 2026-12-26T06:42:20 | ALERTA | VIENTO FUERTE: 32.1 km/h (umbral 25.0 km/h)
 2026-12-26 06:42:20,776 | INFO | === Ejecución completada con éxito ===
+2026-12-26 12:38:10,264 | INFO | === Iniciando Weather Automation Pipeline ===
+2026-12-26 12:38:10,264 | INFO | Consultando API (intento 1/3)...
+2026-12-26 12:38:10,366 | INFO | Datos válidos: 27.2°C | Humedad: 64.0% | Viento: 27.9 km/h | Lluvia: 0.0 mm
+2026-12-26 12:38:10,366 | INFO | Registro guardado en data/weather_history.csv.
+2026-12-26 12:38:10,366 | WARNING | 2026-12-26T12:38:10 | ALERTA | VIENTO FUERTE: 27.9 km/h (umbral 25.0 km/h)
+2026-12-26 12:38:10,366 | INFO | === Ejecución completada con éxito ===
