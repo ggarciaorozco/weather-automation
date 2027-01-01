@@ -244,3 +244,9 @@
 2027-01-01 00:46:43,661 | INFO | Registro guardado en data/weather_history.csv.
 2027-01-01 00:46:43,661 | INFO | Condiciones normales. Sin alertas activas.
 2027-01-01 00:46:43,661 | INFO | === Ejecución completada con éxito ===
+2027-01-01 06:58:24,820 | INFO | === Iniciando Weather Automation Pipeline ===
+2027-01-01 06:58:24,820 | INFO | Consultando API (intento 1/3)...
+2027-01-01 06:58:24,863 | INFO | Datos válidos: 26.4°C | Humedad: 92.0% | Viento: 20.0 km/h | Lluvia: 0.0 mm
+2027-01-01 06:58:24,864 | INFO | Registro guardado en data/weather_history.csv.
+2027-01-01 06:58:24,864 | INFO | Condiciones normales. Sin alertas activas.
+2027-01-01 06:58:24,864 | INFO | === Ejecución completada con éxito ===
